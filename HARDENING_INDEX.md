@@ -2,7 +2,7 @@
 <!-- Copyright (c) 2026 Alexander Stephen Donahue -->
 # Hardening Index & Complete Repository Table of Contents
 
-Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper/build`): **153**
+Total indexed tracked repository files: **160**
 
 ## Table of Contents by Directory
 
@@ -17,16 +17,16 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 - [`cpp`](#dir-cpp) (1 files)
 - [`data`](#dir-data) (2 files)
 - [`dist`](#dir-dist) (2 files)
-- [`docs`](#dir-docs) (18 files)
-- [`eshkol`](#dir-eshkol) (2 files)
+- [`docs`](#dir-docs) (21 files)
+- [`eshkol`](#dir-eshkol) (1 files)
 - [`examples`](#dir-examples) (1 files)
 - [`lean`](#dir-lean) (18 files)
 - [`paper`](#dir-paper) (6 files)
 - [`python`](#dir-python) (1 files)
 - [`reference`](#dir-reference) (1 files)
-- [`results`](#dir-results) (12 files)
+- [`results`](#dir-results) (15 files)
 - [`rust`](#dir-rust) (3 files)
-- [`scripts`](#dir-scripts) (9 files)
+- [`scripts`](#dir-scripts) (11 files)
 - [`stack`](#dir-stack) (3 files)
 - [`tests`](#dir-tests) (1 files)
 - [`third_party`](#dir-third_party) (15 files)
@@ -37,7 +37,6 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | File | Lines | Bytes |
 |---|---:|---:|
 | `.editorconfig` | 15 | 222 |
-| `.env.example` | 4 | 285 |
 | `.gitattributes` | 15 | 237 |
 | `.gitignore` | 37 | 370 |
 | `.zenodo.json` | 24 | 950 |
@@ -50,22 +49,17 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | `CONTRIBUTING.md` | 12 | 1,273 |
 | `DEVIATIONS.md` | 12 | 1,599 |
 | `ERRATA.md` | 7 | 469 |
-| `formalization.yaml` | 66 | 3,297 |
+| `FALSIFIABILITY.md` | 19 | 3,741 |
 | `GEMINI.md` | 1 | 13 |
-| `HARDENING_INDEX.md` | 310 | 9,918 |
-| `HARDENING_LOG.md` | 29 | 5,092 |
-| `justfile` | 64 | 3,070 |
+| `HARDENING_INDEX.md` | 312 | 10,007 |
+| `HARDENING_LOG.md` | 30 | 5,981 |
 | `LICENSE` | 157 | 8,504 |
 | `LICENSE-DOCS` | 25 | 1,226 |
 | `LIMITATIONS.md` | 28 | 3,866 |
-| `llms-full.txt` | 19 | 2,905 |
-| `llms.txt` | 19 | 1,589 |
 | `MANIFEST.sha256` | 20 | 1,916 |
 | `PREREGISTRATION.md` | 34 | 4,081 |
 | `README.md` | 146 | 11,891 |
 | `REPLICATION.md` | 47 | 2,428 |
-| `repo-standard.schema.json` | 245 | 5,417 |
-| `repo.yaml` | 123 | 8,242 |
 | `REUSE.toml` | 16 | 721 |
 | `ROADMAP.md` | 13 | 1,465 |
 | `SECURITY.md` | 14 | 879 |
@@ -73,6 +67,12 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | `THIRD_PARTY_NOTICES.md` | 19 | 2,133 |
 | `UPGRADING.md` | 8 | 741 |
 | `VERSION` | 1 | 6 |
+| `formalization.yaml` | 66 | 3,297 |
+| `justfile` | 72 | 3,344 |
+| `llms-full.txt` | 19 | 2,905 |
+| `llms.txt` | 19 | 1,589 |
+| `repo-standard.schema.json` | 245 | 5,417 |
+| `repo.yaml` | 123 | 8,242 |
 
 ## <a id="dir-rootcursor"></a>`.cursor`
 
@@ -146,15 +146,16 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 
 | File | Lines | Bytes |
 |---|---:|---:|
-| `dist/arxiv_submission.tar.gz` | binary | 167,872 |
 | `dist/Donahue_2026_Quandle_Orbit_Conduit_Frontier.pdf` | binary | 356,314 |
+| `dist/arxiv_submission.tar.gz` | binary | 167,872 |
 
 ## <a id="dir-docs"></a>`docs`
 
 | File | Lines | Bytes |
 |---|---:|---:|
-| `docs/adr/0001-architecture.md` | 18 | 1,793 |
 | `docs/AI.md` | 12 | 1,290 |
+| `docs/STATEMENT_FIDELITY.md` | 16 | 3,399 |
+| `docs/adr/0001-architecture.md` | 18 | 1,793 |
 | `docs/architecture.md` | 30 | 2,817 |
 | `docs/build-standard.md` | 1742 | 109,226 |
 | `docs/faq.md` | 17 | 2,208 |
@@ -166,9 +167,11 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | `docs/media/social-preview.svg` | 32 | 3,370 |
 | `docs/operations.md` | 13 | 1,106 |
 | `docs/reviews/2026-12-03-redteam.md` | 25 | 5,123 |
+| `docs/reviews/HARDENING_CYCLE_1.md` | 1028 | 122,178 |
+| `docs/reviews/HARDENING_CYCLE_2.md` | 1028 | 122,178 |
+| `docs/reviews/HARDENING_CYCLE_3.md` | 1028 | 122,239 |
 | `docs/run-log.md` | 14 | 1,764 |
 | `docs/site/index.html` | 62 | 5,072 |
-| `docs/STATEMENT_FIDELITY.md` | 16 | 3,399 |
 | `docs/threat-model.md` | 14 | 2,255 |
 | `docs/verification.md` | 30 | 3,073 |
 
@@ -177,7 +180,6 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | File | Lines | Bytes |
 |---|---:|---:|
 | `eshkol/orbit_conduit.esk` | 107 | 3,757 |
-| `eshkol/orbit_conduit.exe.tmp.o` | binary | 296,065 |
 
 ## <a id="dir-examples"></a>`examples`
 
@@ -190,10 +192,7 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | File | Lines | Bytes |
 |---|---:|---:|
 | `lean/Challenge.lean` | 99 | 5,252 |
-| `lean/comparator.json` | 14 | 370 |
-| `lean/lake-manifest.json` | 4 | 93 |
-| `lean/lakefile.toml` | 25 | 456 |
-| `lean/lean-toolchain` | 1 | 25 |
+| `lean/OrbitConduit.lean` | 12 | 419 |
 | `lean/OrbitConduit/AdversarialTests.lean` | 74 | 3,301 |
 | `lean/OrbitConduit/Basic.lean` | 182 | 8,613 |
 | `lean/OrbitConduit/GeometryBounds.lean` | 152 | 8,590 |
@@ -202,11 +201,14 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | `lean/OrbitConduit/QuadirectionalYBE.lean` | 307 | 15,050 |
 | `lean/OrbitConduit/Reduction.lean` | 85 | 3,574 |
 | `lean/OrbitConduit/UTTransvection.lean` | 955 | 40,423 |
-| `lean/OrbitConduit.lean` | 12 | 419 |
 | `lean/PalomarChallenge.lean` | 34 | 1,050 |
 | `lean/PalomarSolution.lean` | 41 | 1,315 |
 | `lean/Solution.lean` | 57 | 2,489 |
 | `lean/VerifyAxioms.lean` | 61 | 3,677 |
+| `lean/comparator.json` | 14 | 370 |
+| `lean/lake-manifest.json` | 4 | 93 |
+| `lean/lakefile.toml` | 25 | 456 |
+| `lean/lean-toolchain` | 1 | 25 |
 
 ## <a id="dir-paper"></a>`paper`
 
@@ -235,11 +237,14 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 
 | File | Lines | Bytes |
 |---|---:|---:|
+| `results/harden_cycle1_1000.json` | 73 | 1,598 |
+| `results/harden_cycle2_1000.json` | 73 | 1,598 |
+| `results/harden_cycle3_1000.json` | 73 | 1,598 |
 | `results/hardening_cycle1_report.json` | 9 | 151 |
 | `results/hardening_cycle2_report.json` | 9 | 151 |
+| `results/hardening_cycle3_report.json` | 9 | 151 |
 | `results/lean_axioms.txt` | 53 | 4,522 |
 | `results/moonlab_conduit_report.json` | 478 | 12,219 |
-| `results/nanoda_config.json` | 13 | 381 |
 | `results/prereg_benchmark.json` | 153 | 3,895 |
 | `results/python_mutation_report.json` | 39 | 675 |
 | `results/python_oracle_report.json` | 53 | 887 |
@@ -260,11 +265,13 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 
 | File | Lines | Bytes |
 |---|---:|---:|
-| `scripts/audit-checks.tsv` | 107 | 8,384 |
 | `scripts/Audit-Repo.ps1` | 250 | 17,146 |
+| `scripts/audit-checks.tsv` | 107 | 8,384 |
 | `scripts/audit-repo.sh` | 204 | 14,011 |
 | `scripts/check_readme_axioms.py` | 33 | 1,169 |
-| `scripts/dev.ps1` | 104 | 4,597 |
+| `scripts/dev.ps1` | 116 | 5,016 |
+| `scripts/export_release_packs.py` | 574 | 33,721 |
+| `scripts/harden_3x1000.py` | 952 | 62,989 |
 | `scripts/harden_3x_cycles.py` | 257 | 11,825 |
 | `scripts/mutation_check.py` | 68 | 2,784 |
 | `scripts/run_prereg_benchmark.py` | 334 | 14,064 |
@@ -288,13 +295,14 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 
 | File | Lines | Bytes |
 |---|---:|---:|
+| `third_party/README.md` | 18 | 1,581 |
 | `third_party/moonlab/LICENSE` | 21 | 1,070 |
+| `third_party/moonlab/PROVENANCE.md` | 34 | 1,973 |
 | `third_party/moonlab/moonlab.js` | 4008 | 279,431 |
 | `third_party/moonlab/moonlab.wasm` | binary | 1,484,413 |
-| `third_party/moonlab/PROVENANCE.md` | 34 | 1,973 |
-| `third_party/qgtl/include/quantum_geometric/distributed/differential_geometry.h` | 683 | 20,117 |
 | `third_party/qgtl/LICENSE` | 21 | 1,065 |
 | `third_party/qgtl/PROVENANCE.md` | 30 | 1,833 |
+| `third_party/qgtl/include/quantum_geometric/distributed/differential_geometry.h` | 683 | 20,117 |
 | `third_party/qgtl/src/quantum_geometric/distributed/differential_geometry.c` | 3617 | 131,927 |
 | `third_party/qgtl/stub/cblas.h` | 1 | 138 |
 | `third_party/quantum_rng/LICENSE` | 21 | 1,065 |
@@ -302,11 +310,9 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | `third_party/quantum_rng/src/common/secure_memory.h` | 91 | 2,799 |
 | `third_party/quantum_rng/src/quantum_rng/quantum_rng.c` | 607 | 21,552 |
 | `third_party/quantum_rng/src/quantum_rng/quantum_rng.h` | 218 | 6,731 |
-| `third_party/README.md` | 18 | 1,581 |
 
 ## <a id="dir-zig"></a>`zig`
 
 | File | Lines | Bytes |
 |---|---:|---:|
 | `zig/verify_orbit_conduit.zig` | 222 | 7,663 |
-

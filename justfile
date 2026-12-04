@@ -8,10 +8,18 @@ default:
     @just --list
 
 # Reproduce the entire verified pipeline from a clean clone
-reproduce: lean kernels polyglot test figures paper audit
+reproduce: lean kernels polyglot test figures paper harden audit
 
 # Run all formal proof, kernel, polyglot, and unit/mutation verifiers
 verify: lean kernels polyglot test
+
+# Run 1,000-check non-redundant hardening audit (Cycle 3)
+harden:
+    python3 scripts/harden_3x1000.py --cycle 3
+
+# Export 14-format archival White Paper pack & Repo Checklist dossier (local archival helper)
+export-packs:
+    python3 scripts/export_release_packs.py
 
 # Build all 17 Lean 4.35.0 modules (139 theorems, zero Mathlib) with zero warnings
 lean:

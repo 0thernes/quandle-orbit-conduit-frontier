@@ -9,7 +9,7 @@
     pwsh scripts/dev.ps1 audit
 #>
 param(
-    [ValidateSet("build", "verify", "engines", "test", "figures", "paper", "audit", "all")]
+    [ValidateSet("build", "verify", "engines", "test", "figures", "paper", "harden", "export", "audit", "all")]
     [string]$Task = "verify"
 )
 
@@ -88,6 +88,16 @@ function Invoke-Paper {
     } finally { Pop-Location }
 }
 
+function Invoke-Harden {
+    & $Py -B (Join-Path $Root "scripts\harden_3x1000.py") --cycle 3
+    if ($LASTEXITCODE -ne 0) { throw "harden_3x1000 failed" }
+}
+
+function Invoke-Export {
+    & $Py -B (Join-Path $Root "scripts\export_release_packs.py")
+    if ($LASTEXITCODE -ne 0) { throw "export_release_packs failed" }
+}
+
 function Invoke-Audit {
     & pwsh (Join-Path $Root "scripts\Audit-Repo.ps1") -Path $Root
 }
@@ -99,6 +109,8 @@ switch ($Task) {
     "test"    { Invoke-Tests }
     "figures" { Invoke-Figures }
     "paper"   { Invoke-Paper }
+    "harden"  { Invoke-Harden }
+    "export"  { Invoke-Export }
     "audit"   { Invoke-Audit }
-    "all"     { Invoke-Build; Invoke-Verify; Invoke-Engines; Invoke-Tests; Invoke-Figures; Invoke-Paper; Invoke-Audit }
+    "all"     { Invoke-Build; Invoke-Verify; Invoke-Engines; Invoke-Tests; Invoke-Figures; Invoke-Paper; Invoke-Harden; Invoke-Audit }
 }
