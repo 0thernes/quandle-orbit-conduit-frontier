@@ -1,0 +1,153 @@
+{
+  "protocol": "PREREGISTRATION.md (sealed prior to stochastic execution)",
+  "classification": "numerical_approximation",
+  "n_seeds": 64,
+  "seed_range": [
+    1000,
+    1063
+  ],
+  "exclusions": 0,
+  "sign_flip_permutations": 10000,
+  "bootstrap_resamples": 5000,
+  "H1_tolerance_robustness": {
+    "primary_sigma": "1.0%",
+    "by_sigma": {
+      "0.5%": {
+        "median_rac_ratio": 13.423340659332027,
+        "mean_rac_ratio": 13.422033358460979,
+        "ci95_rac_ratio": [
+          13.416333520900599,
+          13.427791639326292
+        ],
+        "cohens_d_delta": 522.3130296537338,
+        "p_raw_signflip": 9.999000099990002e-05,
+        "median_imb_reduction": 0.8690476246167782,
+        "mean_circle_rac_rdc": 19.14609317395936,
+        "mean_qosc4_rac_rdc": 1.4264674138535554
+      },
+      "1.0%": {
+        "median_rac_ratio": 13.444618186415735,
+        "mean_rac_ratio": 13.442022312553075,
+        "ci95_rac_ratio": [
+          13.430218429024057,
+          13.453821271692396
+        ],
+        "cohens_d_delta": 261.0261061460489,
+        "p_raw_signflip": 9.999000099990002e-05,
+        "median_imb_reduction": 0.9084527415332735,
+        "mean_circle_rac_rdc": 19.175774212678462,
+        "mean_qosc4_rac_rdc": 1.4265542761990953
+      },
+      "2.0%": {
+        "median_rac_ratio": 13.485655038672915,
+        "mean_rac_ratio": 13.480591066651991,
+        "ci95_rac_ratio": [
+          13.457540698607884,
+          13.503344586101404
+        ],
+        "cohens_d_delta": 130.36378986207893,
+        "p_raw_signflip": 9.999000099990002e-05,
+        "median_imb_reduction": 0.9848331984671503,
+        "mean_circle_rac_rdc": 19.235453862707068,
+        "mean_qosc4_rac_rdc": 1.4268999791176378
+      }
+    },
+    "p_holm": 0.00029997000299970003,
+    "supported": true,
+    "paired_ratios_1pct": [
+      13.3991,
+      13.4681,
+      13.423,
+      13.3864,
+      13.4405,
+      13.5559,
+      13.4517,
+      13.4314,
+      13.4061,
+      13.4542,
+      13.4277,
+      13.4548,
+      13.4704,
+      13.4861,
+      13.5041,
+      13.4448,
+      13.5192,
+      13.4063,
+      13.4926,
+      13.4037,
+      13.3533,
+      13.3825,
+      13.4072,
+      13.4599,
+      13.4552,
+      13.4215,
+      13.362,
+      13.4639,
+      13.4152,
+      13.4006,
+      13.4559,
+      13.4586,
+      13.4631,
+      13.4758,
+      13.3456,
+      13.4489,
+      13.4445,
+      13.4283,
+      13.5142,
+      13.4013,
+      13.3323,
+      13.5464,
+      13.5335,
+      13.4615,
+      13.3761,
+      13.4617,
+      13.4586,
+      13.4699,
+      13.5035,
+      13.4299,
+      13.4112,
+      13.4206,
+      13.4959,
+      13.4693,
+      13.4918,
+      13.4959,
+      13.3774,
+      13.3905,
+      13.4095,
+      13.4287,
+      13.4156,
+      13.4805,
+      13.4139,
+      13.4318
+    ]
+  },
+  "H2_height3_twins_quantum_geometry": {
+    "qgtl_g_tt_q6a": 0.0,
+    "qgtl_g_tt_q6b": 0.499999998,
+    "qgtl_metric_gap": 0.499999998,
+    "moonlab_mean_purity_gap": 0.3125044974169194,
+    "moonlab_mean_fidelity_gap": 0.37814762417522685,
+    "ci95_purity_gap": [
+      0.2814243132946719,
+      0.34279439736165174
+    ],
+    "cohens_d_purity_gap": 2.4692642077625035,
+    "p_raw_signflip": 9.999000099990002e-05,
+    "p_holm": 0.00029997000299970003,
+    "supported": true
+  },
+  "H3_honest_null_qrng_vs_splitmix64": {
+    "mean_diff_rac_ratio": -0.01096383378863336,
+    "ci95_diff_rac_ratio": [
+      -0.026810009834548454,
+      0.00550722230472131
+    ],
+    "cohens_d": -0.16528894185252394,
+    "mean_diff_imbalance": -0.0006779341097005805,
+    "p_raw_signflip": 0.19038096190380963,
+    "p_holm": 0.19038096190380963,
+    "null_control_confirmed": true,
+    "honest_interpretation": "No statistically significant difference between vendored Tsotchke quantum_rng mixer and standard SplitMix64 (classical deterministic PRNG null verified)."
+  },
+  "all_preregistered_checks_ok": true
+}

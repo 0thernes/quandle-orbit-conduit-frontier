@@ -1,0 +1,15 @@
+{
+  "engine": "c11-exhaustive-quandle-census",
+  "classification": "exact_finite_enumeration",
+  "oeis_reference": "A181769",
+  "orders": [
+    {"n":1,"quandles_total":1,"oeis_a181769":1,"tos_count":1,"distinct_trees":1,"recognizable_trees":1,"conj1_holds":true,"trees":[{"sig":"1","count":1,"is_tn_or_tmn":true}]},
+    {"n":2,"quandles_total":1,"oeis_a181769":1,"tos_count":1,"distinct_trees":1,"recognizable_trees":1,"conj1_holds":true,"trees":[{"sig":"T2","count":1,"is_tn_or_tmn":true}]},
+    {"n":3,"quandles_total":3,"oeis_a181769":3,"tos_count":2,"distinct_trees":2,"recognizable_trees":2,"conj1_holds":true,"trees":[{"sig":"T3","count":1,"is_tn_or_tmn":true},{"sig":"(1,T2)","count":1,"is_tn_or_tmn":true}]},
+    {"n":4,"quandles_total":7,"oeis_a181769":7,"tos_count":5,"distinct_trees":4,"recognizable_trees":3,"conj1_holds":true,"trees":[{"sig":"T4","count":1,"is_tn_or_tmn":true},{"sig":"(1,1,T2)","count":2,"is_tn_or_tmn":false},{"sig":"(1,T3)","count":1,"is_tn_or_tmn":true},{"sig":"(T2,T2)","count":1,"is_tn_or_tmn":true}]},
+    {"n":5,"quandles_total":22,"oeis_a181769":22,"tos_count":15,"distinct_trees":6,"recognizable_trees":3,"conj1_holds":true,"trees":[{"sig":"T5","count":1,"is_tn_or_tmn":true},{"sig":"(1,1,1,T2)","count":3,"is_tn_or_tmn":false},{"sig":"(1,1,T3)","count":3,"is_tn_or_tmn":false},{"sig":"(1,T2,T2)","count":6,"is_tn_or_tmn":false},{"sig":"(1,T4)","count":1,"is_tn_or_tmn":true},{"sig":"(T2,T3)","count":1,"is_tn_or_tmn":true}]},
+    {"n":6,"quandles_total":73,"oeis_a181769":73,"tos_count":57,"distinct_trees":11,"recognizable_trees":4,"conj1_holds":true,"trees":[{"sig":"T6","count":1,"is_tn_or_tmn":true},{"sig":"(1,1,1,1,T2)","count":4,"is_tn_or_tmn":false},{"sig":"(1,1,1,T3)","count":5,"is_tn_or_tmn":false},{"sig":"(1,1,T2,T2)","count":18,"is_tn_or_tmn":false},{"sig":"(1,1,T4)","count":5,"is_tn_or_tmn":false},{"sig":"(1,T2,T3)","count":12,"is_tn_or_tmn":false},{"sig":"(1,T5)","count":1,"is_tn_or_tmn":true},{"sig":"(T2,T2,T2)","count":7,"is_tn_or_tmn":false},{"sig":"(T2,T4)","count":1,"is_tn_or_tmn":true},{"sig":"(T3,T3)","count":1,"is_tn_or_tmn":true},{"sig":"((T2,T2),T2)","count":2,"is_tn_or_tmn":false}]},
+    {"n":7,"quandles_total":298,"oeis_a181769":298,"tos_count":250,"distinct_trees":15,"recognizable_trees":4,"conj1_holds":true,"trees":[{"sig":"T7","count":1,"is_tn_or_tmn":true},{"sig":"(1,1,1,1,1,T2)","count":5,"is_tn_or_tmn":false},{"sig":"(1,1,1,1,T3)","count":8,"is_tn_or_tmn":false},{"sig":"(1,1,1,T2,T2)","count":38,"is_tn_or_tmn":false},{"sig":"(1,1,1,T4)","count":12,"is_tn_or_tmn":false},{"sig":"(1,1,T2,T3)","count":53,"is_tn_or_tmn":false},{"sig":"(1,1,T5)","count":4,"is_tn_or_tmn":false},{"sig":"(1,T2,T2,T2)","count":70,"is_tn_or_tmn":false},{"sig":"(1,T2,T4)","count":21,"is_tn_or_tmn":false},{"sig":"(1,T3,T3)","count":10,"is_tn_or_tmn":false},{"sig":"(1,T6)","count":1,"is_tn_or_tmn":true},{"sig":"(T2,T2,T3)","count":21,"is_tn_or_tmn":false},{"sig":"((T2,T2),1,T2)","count":4,"is_tn_or_tmn":false},{"sig":"(T2,T5)","count":1,"is_tn_or_tmn":true},{"sig":"(T3,T4)","count":1,"is_tn_or_tmn":true}]}
+  ],
+  "all_passed": true
+}

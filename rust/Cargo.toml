@@ -1,0 +1,13 @@
+[package]
+name = "quandle-orbit-conduit"
+version = "1.0.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Safe Rust algebraic verifier, 2D Helmholtz skin-effect PDE solver, and watertight 3D STL CAD generator for the QOSC-4 quadirectional non-circular conduit."
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
