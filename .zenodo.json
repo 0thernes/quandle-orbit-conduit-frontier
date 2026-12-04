@@ -1,0 +1,24 @@
+{
+  "title": "Unbounded Reductivity in Quasi-Trivial Quandles, Orbit-Series Tree Recognizability, and the QOSC-4 Non-Circular Quadirectional Conduit Architecture",
+  "upload_type": "software",
+  "description": "Zero-Mathlib Lean 4.35.0 formalization (139 theorems, 6/6 independent kernels), exhaustive n=1..7 OEIS A181769 census, safe Rust 2D Helmholtz PDE & watertight 3D STL CAD generator, 9-language polyglot verifiers, pre-registered N=64 classical quantum-geometry benchmark, and 12-page AMS-LaTeX monograph.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "apache-2.0",
+  "version": "1.0.0",
+  "keywords": [
+    "quandles",
+    "orbit series",
+    "reductivity",
+    "Yang-Baxter equation",
+    "Lean 4",
+    "formal verification",
+    "hollow-core waveguide",
+    "quantum geometric tensor"
+  ]
+}

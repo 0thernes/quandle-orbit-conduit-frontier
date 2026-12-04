@@ -1,0 +1,19 @@
+# Quandle Orbit-Series Frontier & QOSC-4 Conduit
+
+> Machine-checked Lean 4.35.0 resolutions of BCNW (2021) Question 5.25 Part 2 and Li-Nasybullov-Yan (2026) Conjecture 1 (height <= 2 + height-3 twins + exhaustive n <= 7 OEIS A181769 census), linked directly to the QOSC-4 non-circular hypocycloid hollow-core quadirectional conduit architecture.
+
+## Author & Verification Status
+- Author: Alexander Stephen Donahue (ORCID 0009-0006-8168-9648), Independent Researcher, Spokane, WA, USA
+- Status: Preprint (Not peer reviewed) | Version 1.0.0 | Dual-licensed Apache-2.0 / CC-BY-4.0
+- Lean 4.35.0: 139 theorems, 0 Mathlib, 0 sorry, 6/6 independent kernels PASS
+- Polyglot: Rust (#![forbid(unsafe_code)]), ISO C11, ISO C++20, Zig 0.17.0, Dual-ABI x86-64 ASM, LLVM Eshkol v1.3.6-evolve, Moonlab WASM, QGTL, QRNG, Python 3.12
+
+## Key Entry Points
+- [README.md](README.md): Overview, Quickstart, verbatim `#print axioms`
+- [CLAIMS.md](CLAIMS.md): Numbered claims ledger C1..C10 with falsification conditions
+- [LIMITATIONS.md](LIMITATIONS.md): Honest epistemic boundaries and open problems
+- [PREREGISTRATION.md](PREREGISTRATION.md): Sealed H1/H2/H3 empirical benchmark protocol
+- [REPLICATION.md](REPLICATION.md): Clean-clone reproduction guide
+- [dist/Donahue_2026_Quandle_Orbit_Conduit_Frontier.pdf](dist/Donahue_2026_Quandle_Orbit_Conduit_Frontier.pdf): 12-page AMS-LaTeX monograph
+- [lean/PalomarSolution.lean](lean/PalomarSolution.lean): 6 headline formal theorem signatures
+- [cad/qosc4_hypocycloid_conduit.stl](cad/qosc4_hypocycloid_conduit.stl): Watertight 3D STL CAD shell (18,816 tris)

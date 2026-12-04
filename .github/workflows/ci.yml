@@ -1,0 +1,94 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Alexander Stephen Donahue
+# Informational CI workflow (Build Standard v1.2.0 R1-R3: never a merge blocker)
+name: Informational Verification CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  attestations: write
+
+jobs:
+  polyglot-and-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run Python oracle, quickstart, full test suite, and mutation check
+        run: |
+          python reference/oracle.py
+          python examples/quickstart_demo.py
+          python tests/test_all.py
+          python scripts/mutation_check.py
+          python scripts/check_readme_axioms.py
+      - name: Run Rust clippy and release tests
+        working-directory: rust
+        run: |
+          cargo clippy --all-targets -- -D warnings
+          cargo test --release
+      - name: Run C11, C++20, ASM, Moonlab, QGTL, and QRNG (Linux + ASan/UBSan)
+        if: runner.os == 'Linux'
+        run: |
+          mkdir -p results/bin
+          gcc -std=c11 -Wall -Wextra -Werror -Wshadow -O3 c/census_quandles.c -o results/bin/census && ./results/bin/census
+          gcc -std=c11 -O1 -g -fsanitize=address,undefined -Wall -Wextra -Werror c/fuzz_mutate.c -o results/bin/fuzz_asan && ./results/bin/fuzz_asan
+          g++ -std=c++20 -Wall -Wextra -Werror -O3 cpp/verify_constexpr.cpp -o results/bin/cpp20 && ./results/bin/cpp20
+          gcc -std=c11 -Wall -Wextra -Werror -O3 asm/test_asm.c asm/ut_conj_kernel.S -o results/bin/test_asm && ./results/bin/test_asm
+          node stack/conduit_moonlab.cjs
+          gcc -std=c11 -O2 -Ithird_party/qgtl/include -Ithird_party/qgtl/stub stack/conduit_qgtl.c third_party/qgtl/src/quantum_geometric/distributed/differential_geometry.c -lm -o results/bin/qgtl && ./results/bin/qgtl
+          gcc -std=c11 -O2 -Wall -Wextra -Werror stack/conduit_qrng.c -o results/bin/qrng && ./results/bin/qrng
+          python scripts/run_prereg_benchmark.py
+
+  security-scan:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Report-only gitleaks secret scan
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  pages:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs/site
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  release-checksums:
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate release SHA256SUMS
+        run: sha256sum dist/* cad/* data/quandle_tos_census_n1_7.json > SHA256SUMS
+      - name: Attest build provenance
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: "dist/*"

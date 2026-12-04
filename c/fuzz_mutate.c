@@ -169,6 +169,21 @@ static bool test_quandle_suite(int mid) {
     return true;
 }
 
+/* Optional libFuzzer entry point (compiled when -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION is set) */
+#ifdef FUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION
+int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size) {
+    if (size < 6) return 0;
+    uint8_t d = (uint8_t)(3u + (data[0] % 6u));
+    UtElem x = {d, (uint8_t)(data[1] % (d - 1u)), 0u, 0u};
+    UtElem y = {d, (uint8_t)(data[2] % (d - 1u)), 0u, 0u};
+    UtElem z = {d, (uint8_t)(data[3] % (d - 1u)), 0u, 0u};
+    x.u_mask = (uint32_t)data[4] & ((1u << x.k) - 1u);
+    y.v_mask = ((uint32_t)data[5] & ((1u << (d - 2u - y.k)) - 1u)) << (y.k + 2u);
+    if (!ut_eq(ut_op(ut_op(x, y), y), x)) abort();
+    if (!ut_eq(ut_op(ut_op(x, y), z), ut_op(ut_op(x, z), ut_op(y, z)))) abort();
+    return 0;
+}
+#else
 int main(void) {
     /* 1. 100,000-iteration fuzz harness over d in {3, 4, 5, 6, 8, 10} */
     const uint8_t dims[6] = {3, 4, 5, 6, 8, 10};
@@ -207,3 +222,4 @@ int main(void) {
            killed, (double)killed / 6.0, killed == 6 ? "true" : "false");
     return killed == 6 ? 0 : 3;
 }
+#endif

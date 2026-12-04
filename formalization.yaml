@@ -1,0 +1,66 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Copyright (c) 2026 Alexander Stephen Donahue
+schema_version: "1.1"
+title: "Unbounded Reductivity in Quasi-Trivial Quandles, Orbit-Series Tree Recognizability, and the QOSC-4 Non-Circular Quadirectional Conduit Architecture"
+author: "Alexander Stephen Donahue"
+orcid: "0009-0006-8168-9648"
+affiliation: "Independent Researcher, Spokane, WA, USA"
+contact: "0_0@0thernes.art"
+repository: "https://github.com/0thernes/quandle-orbit-conduit-frontier"
+toolchain: "leanprover/lean4:v4.35.0"
+mathlib_dependency: false
+counts:
+  total_lean_theorems: 139
+  lean_build_jobs: 17
+  audited_headline_and_core_theorems: 45
+  exhaustive_census_orders: 7
+  oeis_a181769_n7_total: 298
+  oeis_a181769_n7_tos: 250
+  stl_shell_triangles: 18816
+  stl_core_triangles: 5808
+verified_kernels:
+  - "lean (lake build --wfail, 17 jobs, 0 warnings)"
+  - "leanchecker --fresh PalomarSolution"
+  - "leanchecker-paranoid --fresh PalomarSolution"
+  - "con-leche --verified (58,616 declarations)"
+  - "con-ron --verified (58,616 declarations)"
+  - "nanoda_bin (60,069 declarations, 0 typechecker errors)"
+excluded_local_kernels:
+  - "lean4lean.exe (excluded due to local Lean 4.35.0 Init/*.olean header mismatch)"
+permitted_axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+zero_classical_choice_tracks:
+  - "Track 2B (height2_ge3_orbits_not_recognizable & q6_height3_twins_not_iso: [propext, Quot.sound])"
+  - "Track 3 (constructiveQuandle_iff_yangBaxter, phaseTwisted_ybe_holds, quadirectional_zero_backscatter_and_ybe: [propext, Quot.sound])"
+  - "Track 4 (GeometryBounds exact integer/rational theorems: [propext] / [])"
+native_decide_used: false
+sorry_in_default_targets: false
+palomar_challenge_module: "PalomarChallenge"
+palomar_solution_module: "PalomarSolution"
+comparator_config: "lean/comparator.json"
+verify_axioms_file: "lean/VerifyAxioms.lean"
+headline_theorems:
+  - name: "Palomar.track1_bcnw_question525_unbounded"
+    track: "Track 1: BCNW (2021) Question 5.25 Part 2 Negative Resolution"
+    status: "THEOREM_LEAN"
+  - name: "Palomar.track2a_tmn_recognizable"
+    track: "Track 2A: Recognizability of T_n and T_{m,n}"
+    status: "THEOREM_LEAN"
+  - name: "Palomar.track2b_height2_and_height3_nonrecognizable"
+    track: "Track 2B: All Height-2 k>=3 Non-Recognizable + Height-3 Order-6 Twins"
+    status: "THEOREM_LEAN"
+  - name: "Palomar.track3_quadirectional_ybe_conduit"
+    track: "Track 3: Quadirectional Yang-Baxter Conduit & Zero Intra-Orbit Crosstalk"
+    status: "THEOREM_LEAN"
+  - name: "Palomar.track4_noncircular_conduit_bounds"
+    track: "Track 4: Exact Rational Non-Circular Packing, Skin-Effect, & Velocity Bounds"
+    status: "THEOREM_LEAN"
+  - name: "Palomar.track5_open_height3_reduction"
+    track: "Track 5: Open Height >= 3 Conditional Reduction"
+    status: "REDUCTION_ONLY"
+open_frontier_boundaries:
+  - "BCNW (2021) Question 5.25 Part 1 (whether k-local reductivity bounds orbit-series depth j) remains OPEN."
+  - "Li-Nasybullov-Yan (2026) Conjecture 1 for general height >= 3 remains OPEN beyond our formal reduction and exhaustive n <= 7 census."
+  - "Rust 2D Helmholtz PDE, watertight STL CAD, Moonlab WASM, QGTL, QRNG, and pre-registered Monte Carlo runs are classical numerical_approximation artifacts outside the Lean 4.35.0 trust base."

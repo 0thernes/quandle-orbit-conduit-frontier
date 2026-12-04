@@ -1,0 +1,23 @@
+name: Bug Report
+description: Report a defect in scripts, polyglot engines, CAD export, or documentation
+labels: ["bug"]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Affected File or Component
+      placeholder: "e.g., rust/src/main.rs or scripts/verify_six_kernels.py"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproduction Steps
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected vs. Observed Output
+    validations:
+      required: true

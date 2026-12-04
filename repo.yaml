@@ -1,0 +1,123 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Copyright (c) 2026 Alexander Stephen Donahue
+standard: "1.2.0"
+name: "quandle-orbit-conduit-frontier"
+description: "Machine-checked Lean 4.35.0 resolutions of BCNW (2021) Question 5.25 Part 2 and Li-Nasybullov-Yan (2026) Conjecture 1 (height <= 2 + height-3 twins + n <= 7 OEIS A181769 census), coupled to the QOSC-4 non-circular hypocycloid hollow-core quadirectional conduit architecture (6/6 Lean kernels, 9 languages, watertight STL CAD, pre-registered N=64 Moonlab/QGTL/QRNG benchmark)."
+owner: "Alexander Stephen Donahue"
+year: 2026
+project_type: "research"
+stack:
+  - "python"
+  - "rust"
+  - "zig"
+  - "c-cpp"
+  - "node"
+  - "other"
+flags:
+  public: true
+  package: false
+  visual: true
+  ui: false
+  native: true
+  ai: false
+  personal_data: false
+  service: false
+  deployed: false
+  api: false
+  perf: false
+  concurrent: false
+  numeric: true
+  experimental: true
+  ml: false
+  formal: true
+items:
+  A01: { status: done, evidence: "README.md" }
+  A02: { status: done, evidence: "README.md shields.io & repostatus badges" }
+  A03: { status: done, evidence: "README.md Quickstart" }
+  A04: { status: done, evidence: "README.md Usage Examples" }
+  A05: { status: done, evidence: "docs/media/fig1..fig4.png embedded in README.md" }
+  A06: { status: done, evidence: "LICENSE (Apache-2.0) & LICENSE-DOCS (CC-BY-4.0)" }
+  A07: { status: done, evidence: "CHANGELOG.md" }
+  A08: { status: done, evidence: "VERSION (1.0.0), CITATION.cff, rust/Cargo.toml, .zenodo.json" }
+  A09: { status: done, evidence: "tests/test_all.py, cargo test, zig test, c/fuzz_mutate.c, asm/test_asm.c" }
+  A10: { status: done, evidence: ".github/workflows/ci.yml (informational)" }
+  A11: { status: done, evidence: ".github/workflows/ci.yml tags release job" }
+  A12: { status: done, evidence: ".gitignore" }
+  A13: { status: done, evidence: ".gitattributes and .editorconfig" }
+  A14: { status: done, evidence: "CONTRIBUTING.md" }
+  A15: { status: done, evidence: "CODE_OF_CONDUCT.md" }
+  A16: { status: done, evidence: "SECURITY.md" }
+  A17: { status: done, evidence: "SUPPORT.md" }
+  A18: { status: done, evidence: ".github/ISSUE_TEMPLATE/{bug_report.yml,mathematical_error.yml,config.yml}" }
+  A19: { status: done, evidence: "repo.yaml, README.md, CITATION.cff, .zenodo.json" }
+  A20: { status: done, evidence: "docs/architecture.md" }
+  A21: { status: done, evidence: "docs/adr/0001-architecture.md" }
+  A22: { status: done, evidence: "CITATION.cff" }
+  A23: { status: done, evidence: "git author Alexander Stephen Donahue <0_0@0thernes.art>" }
+  A24: { status: done, evidence: "Zero secrets, transient binaries excluded" }
+  A25: { status: done, evidence: ".github/workflows/ci.yml ubuntu-latest + windows-latest matrix" }
+  A26: { status: done, evidence: "docs/media/social-preview.svg" }
+  A27: { status: done, evidence: ".github/workflows/ci.yml deploy-pages + docs/site/index.html" }
+  A28: { status: n/a, note: "Research repository, not a registry package distribution" }
+  A29: { status: done, evidence: "ROADMAP.md" }
+  A30: { status: done, evidence: ".github/labels.yml with all 10 R7 finding classes" }
+  A31: { status: done, evidence: "justfile & scripts/dev.ps1" }
+  A32: { status: done, evidence: "AGENTS.md, CLAUDE.md, GEMINI.md, .cursor/rules/build-standard.mdc, llms.txt, llms-full.txt" }
+  A33: { status: done, evidence: ".env.example" }
+  A34: { status: n/a, note: "Not a long-running network service" }
+  A35: { status: done, evidence: "docs/operations.md (mirror + git bundle protocol)" }
+  A36: { status: n/a, note: "Not a deployed web service" }
+  A37: { status: n/a, note: "No speed/latency SLA claims made" }
+  A38: { status: n/a, note: "No interactive application UI outside static docs/site" }
+  A39: { status: done, evidence: "THIRD_PARTY_NOTICES.md & REUSE.toml" }
+  A40: { status: done, evidence: "docs/AI.md (no runtime AI model; $0 runtime budget & AI assistance disclosed)" }
+  A41: { status: done, evidence: "UPGRADING.md" }
+  A42: { status: done, evidence: "README.md repostatus Active badge" }
+  A43: { status: done, evidence: "examples/quickstart_demo.py" }
+  A44: { status: done, evidence: "docs/faq.md and docs/glossary.md" }
+  A45: { status: n/a, note: "Collects zero personal data" }
+  B01: { status: done, evidence: "justfile reproduce + REPLICATION.md" }
+  B02: { status: done, evidence: "lean/lean-toolchain, lean/lake-manifest.json, rust/Cargo.lock" }
+  B03: { status: done, evidence: "Clean-room arXiv tarball & bit-exact QRNG/Moonlab match" }
+  B04: { status: done, evidence: "CLAIMS.md" }
+  B05: { status: done, evidence: "tests/test_all.py, NonVacuity.lean, AdversarialTests.lean" }
+  B06: { status: done, evidence: "Live Lean kernel negative tamper gate + AdversarialTests.lean + Moonlab tampered control" }
+  B07: { status: done, evidence: "tests/test_all.py non-idempotent rack & Q_d regression tests" }
+  B08: { status: done, evidence: "results/lean_axioms.txt verbatim check & MANIFEST.sha256" }
+  B09: { status: n/a, note: "No external HTTP/RPC API exposed" }
+  B10: { status: done, evidence: "tests/test_all.py prop_check property tests" }
+  B11: { status: done, evidence: "Differential cross-checking across Lean, Rust, Zig, C11, C++20, ASM, Eshkol, Python" }
+  B12: { status: done, evidence: "reference/oracle.py zero-dep exact oracle" }
+  B13: { status: done, evidence: "c/fuzz_mutate.c (6/6 killed) and scripts/mutation_check.py (6/6 killed)" }
+  B14: { status: done, evidence: "tests/test_all.py test_metamorphic_relabeling_invariance" }
+  B15: { status: done, evidence: "c/fuzz_mutate.c (100,000-iteration fuzzer + libfuzzer LLVMFuzzerTestOneInput hook)" }
+  B16: { status: done, evidence: "justfile sanitize target & ci.yml -fsanitize=address,undefined" }
+  B17: { status: done, evidence: "cargo clippy --all-targets -- -D warnings, lake build --wfail" }
+  B18: { status: done, evidence: "Lean 4 autoImplicit=false, C11 -Wall -Wextra -Werror, C++20 -Wall -Wextra -Werror" }
+  B19: { status: n/a, note: "Deterministic single-process verification engines" }
+  B20: { status: done, evidence: "Exact rational Lean proofs; Rust PDE residual <1e-8; QGTL max err <1e-7" }
+  B21: { status: n/a, note: "Not a distributed runtime service" }
+  B22: { status: done, evidence: "lean/ (139 Lean 4.35.0 theorems verified by 6/6 independent kernels)" }
+  B23: { status: n/a, note: "Algebraic formalization directly verified in Lean 4 type theory" }
+  B24: { status: done, evidence: "Lean 4.35.0 + Rust #![forbid(unsafe_code)] + C++20 constexpr" }
+  B25: { status: n/a, note: "Exact exhaustive finite verification & Lean 4 formal proofs" }
+  B26: { status: n/a, note: "No wall-clock speed/latency claims" }
+  B27: { status: n/a, note: "No runtime latency tracking claims" }
+  B28: { status: done, evidence: "PREREGISTRATION.md & scripts/run_prereg_benchmark.py (N=64 seeds, H3 null control)" }
+  B29: { status: done, evidence: "Exact paired sign-flip permutation tests (B=10,000) in run_prereg_benchmark.py" }
+  B30: { status: done, evidence: "Cohen's d and 95% percentile bootstrap CIs (B=5,000) in results/prereg_benchmark.json" }
+  B31: { status: done, evidence: "Holm-Bonferroni step-down correction across m=3 primary endpoints" }
+  B32: { status: done, evidence: "PREREGISTRATION.md sealed at git commit 7360ff5 before stochastic execution" }
+  B33: { status: n/a, note: "No ML models trained" }
+  B34: { status: n/a, note: "No runtime LLM or AI eval pipeline shipped" }
+  B35: { status: done, evidence: ".github/workflows/ci.yml report-only gitleaks scan" }
+  B36: { status: done, evidence: "docs/threat-model.md" }
+  B37: { status: done, evidence: "MANIFEST.sha256 & .github/workflows/ci.yml SHA256SUMS" }
+  B38: { status: done, evidence: ".github/workflows/ci.yml attest-build-provenance" }
+  B39: { status: done, evidence: "data/MANIFEST.sha256" }
+  B40: { status: done, evidence: "docs/run-log.md & HARDENING_LOG.md" }
+  B41: { status: done, evidence: "LIMITATIONS.md & README.md Limitations" }
+  B42: { status: done, evidence: "CLAIMS.md explicit falsification column" }
+  B43: { status: done, evidence: "REPLICATION.md" }
+  B44: { status: done, evidence: "REPLICATION.md Replication Log" }
+  B45: { status: done, evidence: "docs/reviews/2026-12-03-redteam.md" }

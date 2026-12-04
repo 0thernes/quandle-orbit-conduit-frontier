@@ -1,0 +1,19 @@
+# Quandle Orbit-Series Frontier & QOSC-4 Conduit — Full LLM Context Index
+
+## Summary
+This repository resolves two linked open problems in finite quandle orbit-series theory and uses the resulting algebraic structure (`Q_d`) to engineer the QOSC-4 non-circular, hollow-core, quadirectional waveguide conduit:
+
+1. **Track 1 (BCNW 2021 Question 5.25 Part 2 — COMPLETE NEGATIVE RESOLUTION, `THEOREM_LEAN`):**
+   `lean/OrbitConduit/UTTransvection.lean` proves for all `d >= 2` that `Q_d ⊂ Conj(UT_d(F_2))` has exact size `(d-1)*2^(d-2)`, is an involutory 2-locally reductive quasi-trivial quandle (`Q_d ∈ tOS_2`, depth `j = 2`), is NOT `(d-2)`-reductive for `d >= 3`, and IS `(d-1)`-reductive.
+2. **Track 2 (Li-Nasybullov-Yan 2026 Conjecture 1 — HEIGHT <= 2 RESOLVED + HEIGHT-3 TWINS + n <= 7 CENSUS):**
+   `lean/OrbitConduit/OrbitSeriesTree.lean` proves `T_n` and `T_{m,n}` are recognizable, EVERY height-2 tree with `k >= 3` leaves is non-recognizable (`starMinOp` vs `starFullOp`, `Classical.choice`-free), and `(q6A_op, q6B_op)` are order-6 height-3 non-recognizable twins. `c/census_quandles.c` reproduces OEIS A181769 (`1, 1, 3, 7, 22, 73, 298`; `tOS`: `1, 1, 2, 5, 15, 57, 250`). `lean/OrbitConduit/Reduction.lean` provides a `REDUCTION_ONLY` conditional theorem for the still-open general height >= 3 case.
+3. **Track 3 & Track 4 (QOSC-4 Non-Circular Quadirectional Conduit, `THEOREM_LEAN` + `NUMERICAL_APPROXIMATION`):**
+   `lean/OrbitConduit/QuadirectionalYBE.lean` and `lean/OrbitConduit/GeometryBounds.lean` prove constructive quandle<->YBE, 2-cocycle phase-twisted YBE, 4x quadirectional bijection, zero intra-orbit crosstalk, circle-packing ceilings (`<78%`, `<91%`), lamellar skin-effect gain, and hollow-core vacuum speed leap (`>1.46x`). `rust/src/main.rs` solves 2D complex Helmholtz skin-effect PDEs and exports watertight 3D STL CAD meshes (`cad/qosc4_hypocycloid_conduit.stl` & `cad/qosc4_q4_braided_core.stl`).
+4. **Pre-Registered Empirical Stack (`PREREGISTRATION.md`, N=64 seeds `1000..1063`, `NUMERICAL_APPROXIMATION`):**
+   - H1: `13.445x` median AC conductance gain (`CI95 [13.430, 13.454]`, `p_Holm = 0.0003`).
+   - H2: QGTL Fubini-Study metric gap `0.500000` (`g_A = 0.0` vs `g_B = 0.5`) + Moonlab 6-qubit purity gap `0.3125` (`p_Holm = 0.0003`).
+   - H3: Honest null control (`QRNG mixer vs SplitMix64`: `diff = -0.0110`, `d = -0.165`, `p_Holm = 0.1904`).
+
+## Verification Architecture
+- 6/6 Independent Lean 4.35.0 Kernels: `lean --wfail`, `leanchecker --fresh`, `leanchecker-paranoid --fresh`, `con-leche --verified`, `con-ron --verified`, `nanoda_bin` (zero `sorry`, zero `native_decide`, zero custom axioms).
+- 9 Languages: Lean 4.35.0, Rust (`#![forbid(unsafe_code)]`), ISO C11 (`-Werror -Wshadow`), ISO C++20 (`constexpr`), Zig 0.17.0, Dual-ABI x86-64 ASM, LLVM Eshkol v1.3.6-evolve, Node.js Moonlab WASM + C11 QGTL/QRNG, Python 3.12 (`100%` mutation kill rate).

@@ -1,0 +1,33 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Copyright (c) 2026 Alexander Stephen Donahue
+# 10-Class Build Standard v1.2.0 Finding Taxonomy Labels (Rule R7)
+- name: bug
+  color: "d73a4a"
+  description: "Defect in code, script, or build logic causing incorrect output or failure"
+- name: error
+  color: "b60205"
+  description: "Mathematical, factual, citation, or proof-statement error"
+- name: issue
+  color: "fbca04"
+  description: "General operational, workflow, or usability issue"
+- name: problem
+  color: "e99695"
+  description: "Structural or algorithmic obstacle requiring redesign"
+- name: concern
+  color: "f9d0c4"
+  description: "Risk, epistemic overclaim, or maintainability concern"
+- name: dilemma
+  color: "c5def5"
+  description: "Trade-off between competing engineering or formalization objectives"
+- name: conflict
+  color: "5319e7"
+  description: "Contradiction between files, claims, numbers, or standards"
+- name: gap
+  color: "0075ca"
+  description: "Missing test, missing documentation, or incomplete coverage"
+- name: hole
+  color: "0052cc"
+  description: "Logical loophole, vacuity risk, or missing edge-case check"
+- name: blindspot
+  color: "1d76db"
+  description: "Unexamined assumption, hidden environment dependency, or subtle failure mode"

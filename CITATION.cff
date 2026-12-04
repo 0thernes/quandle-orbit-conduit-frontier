@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Copyright (c) 2026 Alexander Stephen Donahue
+cff-version: 1.2.0
+title: "Unbounded Reductivity in Quasi-Trivial Quandles, Orbit-Series Tree Recognizability, and the QOSC-4 Non-Circular Quadirectional Conduit Architecture"
+message: "If you use this formalization, census, CAD geometry, or monograph, please cite it using these metadata."
+type: software
+version: "1.0.0"
+date-released: "2026-12-03"
+license: Apache-2.0
+repository-code: "https://github.com/0thernes/quandle-orbit-conduit-frontier"
+url: "https://github.com/0thernes/quandle-orbit-conduit-frontier"
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
+    email: "0_0@0thernes.art"
+keywords:
+  - quandles
+  - orbit series
+  - reductivity
+  - orbit series tree
+  - Yang-Baxter equation
+  - Lean 4
+  - formal verification
+  - hollow-core waveguide
+  - quantum geometric tensor

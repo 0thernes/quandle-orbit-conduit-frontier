@@ -1,0 +1,17 @@
+name: Mathematical or Formalization Error
+description: Report a mathematical error, statement-fidelity mismatch, or counterexample
+labels: ["error"]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: Claim ID / Lean Theorem Name
+      placeholder: "e.g., C1 / OrbitConduit.UTTransvection.bcnw_question_5_25_part2_unbounded"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Mathematical Details or Counterexample
+    validations:
+      required: true

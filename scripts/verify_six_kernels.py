@@ -228,7 +228,7 @@ def main() -> None:
             "elapsed_s": dt,
             "diagnostic": (out + err).strip()[:300],
         }
-        print(f"[Gate 3] Live negative tamper (kernel rejects false Q4 2-reductive): pass={tamper_ok} (rc={rc}, {dt}s)")
+        print(f"[Gate 3] Live negative tamper (kernel rejects false circle_beats_91pct): pass={tamper_ok} (rc={rc}, {dt}s)")
         if not tamper_ok:
             failed = True
     finally:

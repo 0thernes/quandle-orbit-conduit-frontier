@@ -103,7 +103,8 @@ class TestQuandleOrbitConduitFrontier(unittest.TestCase):
         gb = exact_geometry_bounds()
         self.assertTrue(gb["all_exact_bounds_hold"])
 
-    def test_property_randomized_qd_laws(self) -> None:
+    def test_prop_check_randomized_qd_laws(self) -> None:
+        """Property-based test (`prop_check`) across 200 random triples in Q_4, Q_5, Q_6, Q_8."""
         rng = random.Random(20261203)
         for d in (4, 5, 6, 8):
             elems = generate_qd(d)
