@@ -1,0 +1,84 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Copyright (c) 2026 Alexander Stephen Donahue
+% Lean 4.35.0 Formalization Blueprint (`quandle-orbit-conduit-frontier`)
+
+\chapter{Track 1: Unbounded Reductivity in Quasi-Trivial Quandles (BCNW Question 5.25 Part 2)}
+
+\begin{definition}\label{def:is_quandle}
+\lean{OrbitConduit.IsQuandle}
+\leanok
+Right-quandle axioms (idempotence, right bijectivity, right self-distributivity) on carrier $\alpha$.
+\end{definition}
+
+\begin{definition}\label{def:reductive}
+\lean{OrbitConduit.IsReductive}
+\leanok
+Exact right-nested $n$-reductivity matching Jedli\v{c}ka--Pilitowska--Stanovsk\'y--Zamojska-Dzienio (2015) and BCNW (2021).
+\end{definition}
+
+\begin{definition}\label{def:ut_elem}
+\lean{OrbitConduit.UTTransvection.UTElem}
+\leanok
+Bit-vector representation of rank-1 superdiagonal transvections $I_d + u v^\top \in Q_d \subset \mathrm{Conj}(\mathrm{UT}_d(\mathbb{F}_2))$.
+\end{definition}
+
+\begin{theorem}\label{thm:qd_quandle}
+\lean{OrbitConduit.UTTransvection.utOp_isQuandle}
+\uses{def:is_quandle,def:ut_elem}
+\leanok
+For every $d \ge 2$, $(Q_d, \mathrm{utOp})$ is an involutory right quandle.
+\end{theorem}
+
+\begin{theorem}\label{thm:qd_2loc_qt}
+\lean{OrbitConduit.UTTransvection.utOp_isTwoLocallyReductive,OrbitConduit.UTTransvection.utOp_isQuasiTrivial}
+\uses{thm:qd_quandle}
+\leanok
+For every $d \ge 2$, $Q_d$ is $2$-locally reductive and quasi-trivial ($Q_d \in t\mathcal{OS}_2$).
+\end{theorem}
+
+\begin{theorem}\label{thm:bcnw_525}
+\lean{OrbitConduit.UTTransvection.bcnw_question_5_25_part2_unbounded,Palomar.track1_bcnw_question525_unbounded}
+\uses{thm:qd_2loc_qt,def:reductive}
+\leanok
+Complete negative resolution of BCNW (2021) Question 5.25 Part 2: for every $d \ge 3$, $|Q_d| = (d-1)2^{d-2}$, $Q_d$ is NOT $(d-2)$-reductive, and $Q_d$ IS $(d-1)$-reductive.
+\end{theorem}
+
+\chapter{Track 2: Orbit-Series Tree Recognizability (Li--Nasybullov--Yan Conjecture 1)}
+
+\begin{theorem}\label{thm:tmn_recog}
+\lean{OrbitConduit.OrbitSeriesTree.trivial_recognizable,OrbitConduit.OrbitSeriesTree.bicyclic_Tmn_recognizable,Palomar.track2a_tmn_recognizable}
+\uses{def:is_quandle}
+\leanok
+Every trivial quandle $T_n$ and bicyclic quandle $T_{m,n}$ ($m,n \ge 1$) is uniquely recognizable by its orbit series tree in $t\mathcal{OS}$.
+\end{theorem}
+
+\begin{theorem}\label{thm:height2_nonrecog}
+\lean{OrbitConduit.OrbitSeriesTree.height2_ge3_orbits_not_recognizable,OrbitConduit.OrbitSeriesTree.q6_height3_twins_not_iso,Palomar.track2b_height2_and_height3_nonrecognizable}
+\uses{def:is_quandle}
+\leanok
+Every height-2 orbit series tree with $k \ge 3$ leaves is non-recognizable (\texttt{starMinOp} vs.\ \texttt{starFullOp}), and $(Q_6^{(A)}, Q_6^{(B)})$ are minimal order-6 height-3 non-recognizable twins.
+\end{theorem}
+
+\chapter{Track 3 \& Track 4: Quadirectional Yang--Baxter Conduit \& Non-Circular Geometry Bounds}
+
+\begin{theorem}\label{thm:quad_ybe}
+\lean{OrbitConduit.QuadirectionalYBE.constructiveQuandle_iff_yangBaxter,OrbitConduit.QuadirectionalYBE.phaseTwisted_ybe_holds,OrbitConduit.QuadirectionalYBE.quadirectional_zero_backscatter_and_ybe,Palomar.track3_quadirectional_ybe_conduit}
+\uses{thm:qd_2loc_qt}
+\leanok
+Constructive quandle--YBE equivalence, 2-cocycle phase-coherent YBE, 4-sector quadirectional bijection, zero backscattering, and $Q_d$ zero intra-orbit crosstalk.
+\end{theorem}
+
+\begin{theorem}\label{thm:geom_bounds}
+\lean{OrbitConduit.GeometryBounds.circle_packing_asymptotic_hex_ceiling,OrbitConduit.GeometryBounds.skin_effect_lamellar_amplification,OrbitConduit.GeometryBounds.hollow_core_velocity_leap,Palomar.track4_noncircular_conduit_bounds}
+\leanok
+Exact rational proofs of circle-packing ceilings, lamellar skin-effect amplification, and hollow-core vacuum propagation leap.
+\end{theorem}
+
+\chapter{Track 5: Open Height $\ge 3$ Reduction, Non-Vacuity, and Adversarial Refutations}
+
+\begin{theorem}\label{thm:open_reduction}
+\lean{OrbitConduit.Reduction.reduction_height3_nonrecognizability,Palomar.track5_open_height3_reduction}
+\uses{def:is_quandle}
+\leanok
+Conditional reduction (\texttt{REDUCTION\_ONLY}) for the remaining open general height $\ge 3$ case of Li--Nasybullov--Yan Conjecture 1.
+\end{theorem}

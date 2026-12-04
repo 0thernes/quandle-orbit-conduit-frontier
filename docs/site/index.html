@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- Copyright (c) 2026 Alexander Stephen Donahue -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quandle Orbit-Series Frontier &amp; QOSC-4 Conduit — Verification Explorer</title>
+<style>
+  :root { --bg:#0b132b; --card:#16223f; --fg:#e2e8f0; --muted:#94a3b8; --green:#009e73; --sky:#56b4e9; --amber:#e69f00; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,sans-serif; background:var(--bg); color:var(--fg); line-height:1.55; }
+  header { padding:2rem 1.5rem; max-width:1080px; margin:auto; border-bottom:1px solid #243356; }
+  main { max-width:1080px; margin:auto; padding:1.5rem; }
+  h1 { margin:0 0 .4rem; font-size:1.85rem; }
+  .sub { color:var(--sky); margin:0; font-size:1.05rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1rem; margin:1.5rem 0; }
+  .card { background:var(--card); border:1px solid #26375d; border-radius:10px; padding:1rem 1.15rem; }
+  .kpi { font-size:1.55rem; font-weight:700; color:var(--green); }
+  .tag { display:inline-block; font-size:.75rem; font-weight:700; padding:.15rem .45rem; border-radius:4px; background:#0f2e2a; color:#34d399; border:1px solid #065f46; }
+  .tag-num { background:#2d2108; color:#fbbf24; border-color:#92400e; }
+  table { width:100%; border-collapse:collapse; margin:1rem 0 2rem; font-size:.9rem; }
+  th,td { text-align:left; padding:.6rem .75rem; border-bottom:1px solid #243356; }
+  th { color:var(--sky); }
+  code { background:#0f172a; padding:.12rem .35rem; border-radius:4px; font-size:.85rem; }
+  footer { max-width:1080px; margin:2rem auto; padding:1rem 1.5rem; border-top:1px solid #243356; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Quandle Orbit-Series Frontier &amp; QOSC-4 Conduit</h1>
+  <p class="sub">Zero-Mathlib Lean 4.35.0 Formalization (6/6 Independent Kernels) + 9-Language Polyglot Verification Explorer</p>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><div class="kpi">139 Theorems</div><div>Zero-Mathlib Lean 4.35.0 &middot; Zero <code>sorry</code></div></div>
+    <div class="card"><div class="kpi">6 / 6 Kernels</div><div><code>lean</code>, <code>leanchecker</code>, <code>paranoid</code>, <code>con-leche</code>, <code>con-ron</code>, <code>nanoda_bin</code></div></div>
+    <div class="card"><div class="kpi">OEIS A181769</div><div>Exact $n=1..7$ census: 1, 1, 3, 7, 22, 73, 298</div></div>
+    <div class="card"><div class="kpi">13.445&times; Gain</div><div>Pre-registered H1 ($N=64$, $p_{\mathrm{Holm}}=0.0003$)</div></div>
+  </div>
+  <h2>Headline Formal Blueprint Nodes</h2>
+  <table>
+    <thead><tr><th>Track</th><th>Claim</th><th>Lean Declaration</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Track 1</td><td>BCNW (2021) Q5.25 Part 2 Negative Resolution ($\forall d \ge 2$, $Q_d \in t\mathcal{OS}_2$, $i=d-1$)</td><td><code>Palomar.track1_bcnw_question525_unbounded</code></td><td><span class="tag">THEOREM_LEAN</span></td></tr>
+      <tr><td>Track 2A</td><td>Recognizability of $T_n$ and $T_{m,n}$ ($\forall m,n \ge 1$)</td><td><code>Palomar.track2a_tmn_recognizable</code></td><td><span class="tag">THEOREM_LEAN</span></td></tr>
+      <tr><td>Track 2B</td><td>All height-2 $k\ge 3$ trees non-recognizable + height-3 order-6 twins $Q_6^{(A)}\not\cong Q_6^{(B)}$</td><td><code>Palomar.track2b_height2_and_height3_nonrecognizable</code></td><td><span class="tag">THEOREM_LEAN</span></td></tr>
+      <tr><td>Track 3</td><td>Constructive Quandle&harr;YBE, 2-Cocycle YBE, 4&times; Quadirectional Bijection</td><td><code>Palomar.track3_quadirectional_ybe_conduit</code></td><td><span class="tag">THEOREM_LEAN</span></td></tr>
+      <tr><td>Track 4</td><td>Circle-Packing Ceilings (&lt;78%, &lt;91%), Lamellar Skin Gain, Vacuum Speed &gt;1.46&times;</td><td><code>Palomar.track4_noncircular_conduit_bounds</code></td><td><span class="tag">THEOREM_LEAN</span></td></tr>
+      <tr><td>Track 5</td><td>Open Height &ge; 3 Conditional Reduction (general case OPEN)</td><td><code>Palomar.track5_open_height3_reduction</code></td><td><span class="tag tag-num">REDUCTION_ONLY</span></td></tr>
+    </tbody>
+  </table>
+  <h2>Physical CAD &amp; Empirical Artifacts</h2>
+  <ul>
+    <li>Frozen AMS-LaTeX Monograph (12 pages, 0 warnings, 0.00 pt overfull): <code>dist/Donahue_2026_Quandle_Orbit_Conduit_Frontier.pdf</code></li>
+    <li>Clean-Room arXiv Source Bundle: <code>dist/arxiv_submission.tar.gz</code></li>
+    <li>Watertight 3D STL CAD Meshes (0 open / 0 non-manifold edges): <code>cad/qosc4_hypocycloid_conduit.stl</code> (18,816 tris) &amp; <code>cad/qosc4_q4_braided_core.stl</code> (5,808 tris)</li>
+    <li>Pre-Registered Benchmark (<code>N=64</code>): <code>results/prereg_benchmark.json</code></li>
+  </ul>
+</main>
+<footer>Alexander Stephen Donahue (ORCID 0009-0006-8168-9648) &middot; Independent Researcher, Spokane, WA, USA &middot; Preprint (Not peer reviewed) &middot; Apache-2.0 / CC-BY-4.0</footer>
+</body>
+</html>
