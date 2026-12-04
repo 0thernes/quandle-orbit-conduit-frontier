@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#1C2541"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#009E73"/>
+      <stop offset="50%" stop-color="#56B4E9"/>
+      <stop offset="100%" stop-color="#E69F00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect x="64" y="56" width="1152" height="6" rx="3" fill="url(#acc)"/>
+  <text x="64" y="138" font-family="DejaVu Sans, Arial, sans-serif" font-size="42" font-weight="bold" fill="#FFFFFF">Quandle Orbit-Series Frontier &amp; QOSC-4</text>
+  <text x="64" y="188" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" fill="#56B4E9">Non-Circular Quadirectional Quantum-Topological Conduit Architecture</text>
+  <text x="64" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#E0E6F0">&#8226; Complete Negative Resolution of BCNW (2021) Question 5.25 Part 2 (all d &#8805; 2)</text>
+  <text x="64" y="295" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#E0E6F0">&#8226; Complete Height &#8804; 2 Resolution + Height-3 Twins for Li&#8211;Nasybullov&#8211;Yan Conj. 1</text>
+  <text x="64" y="335" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#E0E6F0">&#8226; Zero-Void Hypocycloid Multi-Lamellar Hollow Conduit (13.4&#215; AC Gain, 48 Channels)</text>
+  <text x="64" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#E0E6F0">&#8226; 139 Zero-Mathlib Lean 4.35.0 Theorems Verified by 6/6 Independent Kernels</text>
+  <text x="64" y="415" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#E0E6F0">&#8226; 9-Language Verification: Lean 4, Rust, Zig, C11, C++20, ASM, Eshkol, Moonlab/QGTL/QRNG</text>
+  <rect x="64" y="475" width="350" height="84" rx="10" fill="#16223F" stroke="#009E73" stroke-width="2"/>
+  <text x="88" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#009E73">6 / 6 Kernels PASS</text>
+  <text x="88" y="542" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#CBD5E1">Lean 4.35.0 &#183; Zero Mathlib &#183; Zero sorry</text>
+  <rect x="444" y="475" width="350" height="84" rx="10" fill="#16223F" stroke="#56B4E9" stroke-width="2"/>
+  <text x="468" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#56B4E9">OEIS A181769 Exact</text>
+  <text x="468" y="542" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#CBD5E1">n=1..7 Census &#183; 298 Quandles &#183; 250 tOS</text>
+  <rect x="824" y="475" width="392" height="84" rx="10" fill="#16223F" stroke="#E69F00" stroke-width="2"/>
+  <text x="848" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#E69F00">Watertight 3D STL CAD</text>
+  <text x="848" y="542" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#CBD5E1">18,816 + 5,808 Tris &#183; 0 Open Edges</text>
+  <text x="64" y="608" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#94A3B8">Alexander Stephen Donahue (ORCID 0009-0006-8168-9648) &#183; Apache-2.0 / CC-BY-4.0</text>
+</svg>

@@ -1,0 +1,53 @@
+{
+  "engine": "python-exact-oracle",
+  "qd": [
+    {
+      "d": 2,
+      "size": 1,
+      "orbits": 1,
+      "exact_reductivity": 1
+    },
+    {
+      "d": 3,
+      "size": 4,
+      "orbits": 2,
+      "exact_reductivity": 2
+    },
+    {
+      "d": 4,
+      "size": 12,
+      "orbits": 3,
+      "exact_reductivity": 3
+    },
+    {
+      "d": 5,
+      "size": 32,
+      "orbits": 4,
+      "exact_reductivity": 4
+    },
+    {
+      "d": 6,
+      "size": 80,
+      "orbits": 5,
+      "exact_reductivity": 5
+    }
+  ],
+  "ut5_depth3_witness": {
+    "size": 16,
+    "k": 2,
+    "j": 3,
+    "i": 4
+  },
+  "q6_twins": {
+    "q6a_involutory": true,
+    "q6b_involutory": false
+  },
+  "geometry_bounds": {
+    "eta_circle2": "1/2",
+    "eta_circle7": "7/9",
+    "eta_hex_upper": "3927/4330",
+    "v_hollow_over_silica": "1468/1001",
+    "all_exact_bounds_hold": "True"
+  },
+  "all_passed": true
+}

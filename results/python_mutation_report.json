@@ -1,0 +1,39 @@
+{
+  "engine": "python-mutation-tester",
+  "mutants_total": 6,
+  "mutants_killed": 6,
+  "kill_rate": 1.0,
+  "details": [
+    {
+      "mutant": "M1_drop_pivot_bit_u",
+      "killed": true,
+      "rc": 1
+    },
+    {
+      "mutant": "M2_invert_lt_parity",
+      "killed": true,
+      "rc": 1
+    },
+    {
+      "mutant": "M3_invert_gt_parity",
+      "killed": true,
+      "rc": 1
+    },
+    {
+      "mutant": "M4_corrupt_xor_to_or",
+      "killed": true,
+      "rc": 1
+    },
+    {
+      "mutant": "M5_drop_idem_check",
+      "killed": true,
+      "rc": 1
+    },
+    {
+      "mutant": "M6_corrupt_q6b_row2",
+      "killed": true,
+      "rc": 1
+    }
+  ],
+  "all_passed": true
+}
