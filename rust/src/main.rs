@@ -428,10 +428,7 @@ fn is_conductor(geom: ConduitGeom, x: f64, y: f64, r_outer: f64) -> bool {
             // Concentric dielectric slots splitting the annulus into 3 coupled lamellar shells
             // (amplifying wetted skin-depth perimeter by ~6x on the same footprint!)
             let frac = (r - r_core) / (r_outer - r_core);
-            if (0.31..0.36).contains(&frac) || (0.64..0.69).contains(&frac) {
-                return false;
-            }
-            true
+            !((0.31..0.36).contains(&frac) || (0.64..0.69).contains(&frac))
         }
     }
 }
