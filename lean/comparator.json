@@ -1,0 +1,14 @@
+{
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "constructive_zero_choice_tracks": [
+    "Palomar.track2b_height2_and_height3_nonrecognizable",
+    "Palomar.track3_quadirectional_ybe_conduit",
+    "Palomar.track4_noncircular_conduit_bounds"
+  ]
+}

@@ -1,0 +1,53 @@
+'Palomar.track1_bcnw_question525_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palomar.track2a_tmn_recognizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palomar.track2b_height2_and_height3_nonrecognizable' depends on axioms: [propext, Quot.sound]
+'Palomar.track3_quadirectional_ybe_conduit' depends on axioms: [propext, Quot.sound]
+'Palomar.track4_noncircular_conduit_bounds' depends on axioms: [propext]
+'Palomar.track5_open_height3_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitConduit.UTTransvection.utOp_isQuandle' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.UTTransvection.utOp_isTwoLocallyReductive' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.UTTransvection.utOp_isQuasiTrivial' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.UTTransvection.utOp_not_reductive_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitConduit.UTTransvection.utOp_is_reductive_exact' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.UTTransvection.utAll_length' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.UTTransvection.utAll_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitConduit.UTTransvection.bcnw_question_5_25_part2_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrbitConduit.OrbitSeriesTree.trivial_recognizable' does not depend on any axioms
+'OrbitConduit.OrbitSeriesTree.bicyclic_Tmn_recognizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitConduit.OrbitSeriesTree.height2_ge3_orbits_not_recognizable' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.OrbitSeriesTree.q6_height3_twins_not_iso' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.OrbitSeriesTree.q6_twins_identical_orbits_and_subquandles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrbitConduit.central_orbit_twist_isQuandle' does not depend on any axioms
+'OrbitConduit.QuadirectionalYBE.constructiveQuandle_iff_yangBaxter' depends on axioms: [propext]
+'OrbitConduit.QuadirectionalYBE.phaseTwisted_ybe_holds' depends on axioms: [propext]
+'OrbitConduit.QuadirectionalYBE.quadirectional_channel_bijection' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.QuadirectionalYBE.quadirectional_zero_backscatter_and_ybe' depends on axioms: [propext]
+'OrbitConduit.QuadirectionalYBE.orbit_cyclic_homogenization' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.QuadirectionalYBE.utConduit_zero_intra_orbit_crosstalk' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.GeometryBounds.circle_packing_n3_strict_ceiling' does not depend on any axioms
+'OrbitConduit.GeometryBounds.circle_packing_n4_strict_ceiling' does not depend on any axioms
+'OrbitConduit.GeometryBounds.circle_packing_asymptotic_hex_ceiling' does not depend on any axioms
+'OrbitConduit.GeometryBounds.conformal_voronoi_dominates_circles' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.GeometryBounds.skin_effect_lamellar_amplification' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.GeometryBounds.hollow_core_velocity_leap' depends on axioms: [propext]
+'OrbitConduit.GeometryBounds.combined_conduit_paradigm_leap' does not depend on any axioms
+'OrbitConduit.NonVacuity.nonvacuity_track1_Q4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitConduit.NonVacuity.nonvacuity_track2_T23' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.NonVacuity.nonvacuity_track2_height2_order4' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.NonVacuity.nonvacuity_track3_cocycle_and_quad48' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.NonVacuity.nonvacuity_track4_conduit_params' does not depend on any axioms
+'OrbitConduit.AdversarialTests.refute_quasitrivial_implies_2reductive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrbitConduit.AdversarialTests.refute_quasitrivial_reductivity_bounded_by_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrbitConduit.AdversarialTests.refute_all_height2_recognizable' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.AdversarialTests.refute_all_height3_recognizable' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.AdversarialTests.refute_circle_packing_beats_91pct' depends on axioms: [propext, Quot.sound]
+'OrbitConduit.Reduction.reduction_height3_nonrecognizability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitConduit.Reduction.reduction_H2_nonvacuous_involutory' does not depend on any axioms
