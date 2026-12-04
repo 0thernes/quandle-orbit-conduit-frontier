@@ -32,11 +32,11 @@ jobs:
           node-version: "20"
       - name: Run Python oracle, quickstart, full test suite, and mutation check
         run: |
-          python reference/oracle.py
-          python examples/quickstart_demo.py
-          python tests/test_all.py
-          python scripts/mutation_check.py
-          python scripts/check_readme_axioms.py
+          python -B reference/oracle.py
+          python -B examples/quickstart_demo.py
+          python -B tests/test_all.py
+          python -B scripts/mutation_check.py
+          python -B scripts/check_readme_axioms.py
       - name: Run Rust clippy and release tests
         working-directory: rust
         run: |
@@ -63,9 +63,11 @@ jobs:
         with:
           fetch-depth: 0
       - name: Report-only gitleaks secret scan
-        uses: gitleaks/gitleaks-action@v2
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          GITLEAKS_VER="8.24.2"
+          curl -sSL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VER}/gitleaks_${GITLEAKS_VER}_linux_x64.tar.gz" -o gitleaks.tar.gz
+          tar -xzf gitleaks.tar.gz gitleaks
+          ./gitleaks detect --source . --no-banner --redact --verbose
 
   pages:
     if: github.ref == 'refs/heads/main'
