@@ -4,38 +4,38 @@
     "lean_reference_wfail": {
       "pass": true,
       "rc": 0,
-      "elapsed_s": 0.19
+      "elapsed_s": 0.186
     },
     "leanchecker_fresh": {
       "pass": true,
       "rc": 0,
-      "elapsed_s": 38.153,
+      "elapsed_s": 37.109,
       "stderr": ""
     },
     "leanchecker_paranoid_fresh": {
       "pass": true,
       "rc": 0,
-      "elapsed_s": 45.853,
+      "elapsed_s": 42.92,
       "stderr": ""
     },
     "con_leche_verified": {
       "pass": true,
       "rc": 0,
-      "elapsed_s": 8.811,
+      "elapsed_s": 7.803,
       "stdout": "con-leche: accepted 58616 declarations (--verified)",
       "stderr": ""
     },
     "con_ron_verified": {
       "pass": true,
       "rc": 0,
-      "elapsed_s": 6.131,
+      "elapsed_s": 6.205,
       "stdout": "con-ron: accepted 58616 declarations (--verified)",
       "stderr": ""
     },
     "nanoda_bin": {
       "pass": true,
       "rc": 0,
-      "elapsed_s": 34.065,
+      "elapsed_s": 32.333,
       "stdout": "Checked 60069 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]",
       "stderr": ""
     }
@@ -44,7 +44,7 @@
     "verify_axioms": {
       "pass": true,
       "rc": 0,
-      "elapsed_s": 0.872,
+      "elapsed_s": 0.806,
       "audited_theorems": 45,
       "banned_hits": []
     },
@@ -63,7 +63,7 @@
     "leanexport": {
       "pass": true,
       "rc": 0,
-      "elapsed_s": 12.449,
+      "elapsed_s": 12.192,
       "bytes": 352130198,
       "sha256": "b608f7dee8b323a25ff59498a34a2fd7f5dbfa79c4174407ff46e495f1fcf789",
       "stderr": "",
@@ -72,8 +72,8 @@
     "live_negative_tamper": {
       "pass": true,
       "rejected_rc": 1,
-      "elapsed_s": 0.858,
-      "diagnostic": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\Cable Optimizing\\quandle-orbit-conduit-frontier\\lean\\tmpfma3jaab.lean:4:79: error: Tactic `decide` proved that the proposition\n  91 * (2 * 17320) \u2264 31416 * 100\nis false"
+      "elapsed_s": 0.769,
+      "diagnostic": "Z:\\[Vibe Coded (AI)]\\ANTIGRAVITY\\Cable Optimizing\\quandle-orbit-conduit-frontier\\lean\\tmp6hbyj17o.lean:4:79: error: Tactic `decide` proved that the proposition\n  91 * (2 * 17320) \u2264 31416 * 100\nis false"
     }
   },
   "stats": {

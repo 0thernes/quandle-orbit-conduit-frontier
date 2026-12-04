@@ -7,11 +7,11 @@
 | # | Kernel Binary | Implementation | Declarations / Jobs | Elapsed | Verdict |
 |---|---|---|---|---|---|
 | 1 | `lean` (`lake build --wfail`) | Reference C++ kernel | 17 jobs, 139 theorems, 0 warnings | 0.19 s | **PASS** |
-| 2 | `leanchecker --fresh` | Fresh-environment C++ kernel | Full `PalomarSolution` | 38.15 s | **PASS** |
-| 3 | `leanchecker-paranoid --fresh` | Paranoid C++ kernel | Full `PalomarSolution` | 45.85 s | **PASS** |
-| 4 | `con-leche --verified` | Independent Rust kernel #1 | 58,616 declarations (`leanexport`) | 8.81 s | **PASS** |
-| 5 | `con-ron --verified` | Independent Rust kernel #2 | 58,616 declarations (`leanexport`) | 6.13 s | **PASS** |
-| 6 | `nanoda_bin` | Independent Rust kernel #3 | 60,069 declarations, 0 typechecker errors | 34.06 s | **PASS** |
+| 2 | `leanchecker --fresh` | Fresh-environment C++ kernel | Full `PalomarSolution` | 37.11 s | **PASS** |
+| 3 | `leanchecker-paranoid --fresh` | Paranoid C++ kernel | Full `PalomarSolution` | 42.92 s | **PASS** |
+| 4 | `con-leche --verified` | Independent Rust kernel #1 | 58,616 declarations (`leanexport`) | 7.80 s | **PASS** |
+| 5 | `con-ron --verified` | Independent Rust kernel #2 | 58,616 declarations (`leanexport`) | 6.21 s | **PASS** |
+| 6 | `nanoda_bin` | Independent Rust kernel #3 | 60,069 declarations, 0 typechecker errors | 32.33 s | **PASS** |
 
 - **Gate 1 (`VerifyAxioms.lean`):** 45 audited theorems strictly within `[propext, Classical.choice, Quot.sound]`, zero `sorryAx`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`, zero custom axioms; Tracks 2B, 3, and 4 strictly `Classical.choice`-free.
 - **Gate 2 (Palomar Signature Lock):** Exact 6/6 theorem signature match between `PalomarChallenge.lean` and `PalomarSolution.lean`.

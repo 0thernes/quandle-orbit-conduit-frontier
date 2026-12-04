@@ -318,11 +318,11 @@ To eliminate single-implementation bias and compiler bugs, our entire formal pro
 \textbf{Engine / Kernel} & \textbf{Role} & \textbf{Verified Scope \& Strict Flags} & \textbf{Verdict} \\
 \midrule
 Lean 4.35.0 (\code{lean --wfail}) & Kernel 1 (C++ ref) & $139$ theorems, $17$ build jobs, $0$ Mathlib, $0$ warnings & \textbf{PASS} ($0.19\,$s) \\
-\code{leanchecker --fresh} & Kernel 2 (C++ fresh) & Full fresh-environment check of \code{PalomarSolution} & \textbf{PASS} ($38.15\,$s) \\
-\code{leanchecker-paranoid} & Kernel 3 (C++ paranoid) & Paranoid re-checking of all terms & \textbf{PASS} ($45.85\,$s) \\
-\code{con-leche --verified} & Kernel 4 (Rust \#1) & $58{,}616$ exported declarations from \code{leanexport} & \textbf{PASS} ($8.81\,$s) \\
-\code{con-ron --verified} & Kernel 5 (Rust \#2) & $58{,}616$ exported declarations from \code{leanexport} & \textbf{PASS} ($6.13\,$s) \\
-\code{nanoda_bin} & Kernel 6 (Rust \#3) & $60{,}069$ exported declarations, $0$ typechecker errors & \textbf{PASS} ($34.06\,$s) \\
+\code{leanchecker --fresh} & Kernel 2 (C++ fresh) & Full fresh-environment check of \code{PalomarSolution} & \textbf{PASS} ($37.11\,$s) \\
+\code{leanchecker-paranoid} & Kernel 3 (C++ paranoid) & Paranoid re-checking of all terms & \textbf{PASS} ($42.92\,$s) \\
+\code{con-leche --verified} & Kernel 4 (Rust \#1) & $58{,}616$ exported declarations from \code{leanexport} & \textbf{PASS} ($7.80\,$s) \\
+\code{con-ron --verified} & Kernel 5 (Rust \#2) & $58{,}616$ exported declarations from \code{leanexport} & \textbf{PASS} ($6.21\,$s) \\
+\code{nanoda_bin} & Kernel 6 (Rust \#3) & $60{,}069$ exported declarations, $0$ typechecker errors & \textbf{PASS} ($32.33\,$s) \\
 Rust (\code{\#![forbid(unsafe_code)]}) & Alg + PDE + STL CAD & \code{clippy -D warnings}, $5/5$ tests, $2$ watertight STLs & \textbf{PASS} \\
 ISO C11 (\code{-Werror -Wshadow}) & Census + Fuzz + Mutate & OEIS~A181769 $n=1..7$, $100$k fuzz, $6/6$ mutants killed & \textbf{PASS} \\
 ISO C++20 (\code{-Werror}) & Compile-time proofs & $6/6$ \code{constexpr static_assert} ($Q_2..Q_4$, $Q_6$, bounds) & \textbf{PASS} \\

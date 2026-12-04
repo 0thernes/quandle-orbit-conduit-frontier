@@ -2,20 +2,20 @@
 <!-- Copyright (c) 2026 Alexander Stephen Donahue -->
 # Hardening Index & Complete Repository Table of Contents
 
-Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper/build`): **148**
+Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper/build`): **153**
 
 ## Table of Contents by Directory
 
-- [`.`](#dir-root) (34 files)
+- [`.`](#dir-root) (37 files)
 - [`.cursor`](#dir-rootcursor) (1 files)
-- [`.github`](#dir-rootgithub) (9 files)
+- [`.github`](#dir-rootgithub) (8 files)
 - [`LICENSES`](#dir-licenses) (3 files)
 - [`asm`](#dir-asm) (2 files)
 - [`blueprint`](#dir-blueprint) (2 files)
 - [`c`](#dir-c) (2 files)
 - [`cad`](#dir-cad) (2 files)
 - [`cpp`](#dir-cpp) (1 files)
-- [`data`](#dir-data) (1 files)
+- [`data`](#dir-data) (2 files)
 - [`dist`](#dir-dist) (2 files)
 - [`docs`](#dir-docs) (18 files)
 - [`eshkol`](#dir-eshkol) (2 files)
@@ -24,7 +24,7 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 - [`paper`](#dir-paper) (6 files)
 - [`python`](#dir-python) (1 files)
 - [`reference`](#dir-reference) (1 files)
-- [`results`](#dir-results) (10 files)
+- [`results`](#dir-results) (12 files)
 - [`rust`](#dir-rust) (3 files)
 - [`scripts`](#dir-scripts) (9 files)
 - [`stack`](#dir-stack) (3 files)
@@ -52,12 +52,15 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | `ERRATA.md` | 7 | 469 |
 | `formalization.yaml` | 66 | 3,297 |
 | `GEMINI.md` | 1 | 13 |
+| `HARDENING_INDEX.md` | 310 | 9,918 |
+| `HARDENING_LOG.md` | 29 | 5,092 |
 | `justfile` | 64 | 3,070 |
 | `LICENSE` | 157 | 8,504 |
 | `LICENSE-DOCS` | 25 | 1,226 |
 | `LIMITATIONS.md` | 28 | 3,866 |
 | `llms-full.txt` | 19 | 2,905 |
 | `llms.txt` | 19 | 1,589 |
+| `MANIFEST.sha256` | 20 | 1,916 |
 | `PREREGISTRATION.md` | 34 | 4,081 |
 | `README.md` | 146 | 11,891 |
 | `REPLICATION.md` | 47 | 2,428 |
@@ -87,7 +90,6 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | `.github/ISSUE_TEMPLATE/feature.yml` | 25 | 570 |
 | `.github/ISSUE_TEMPLATE/mathematical_error.yml` | 17 | 517 |
 | `.github/ISSUE_TEMPLATE/question.yml` | 17 | 361 |
-| `.github/labels.tsv` | 17 | 1,122 |
 | `.github/labels.yml` | 33 | 1,263 |
 | `.github/workflows/ci.yml` | 94 | 3,388 |
 
@@ -137,14 +139,15 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 
 | File | Lines | Bytes |
 |---|---:|---:|
+| `data/MANIFEST.sha256` | 1 | 95 |
 | `data/quandle_tos_census_n1_7.json` | 15 | 3,104 |
 
 ## <a id="dir-dist"></a>`dist`
 
 | File | Lines | Bytes |
 |---|---:|---:|
-| `dist/arxiv_submission.tar.gz` | binary | 167,807 |
-| `dist/Donahue_2026_Quandle_Orbit_Conduit_Frontier.pdf` | binary | 356,236 |
+| `dist/arxiv_submission.tar.gz` | binary | 167,872 |
+| `dist/Donahue_2026_Quandle_Orbit_Conduit_Frontier.pdf` | binary | 356,314 |
 
 ## <a id="dir-docs"></a>`docs`
 
@@ -159,7 +162,7 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | `docs/media/fig1_bcnw_and_census.png` | binary | 276,596 |
 | `docs/media/fig2_qosc4_cad_and_pde.png` | binary | 388,720 |
 | `docs/media/fig3_frequency_sweep_and_prereg.png` | binary | 398,248 |
-| `docs/media/fig4_quantum_geometry_and_kernels.png` | binary | 271,771 |
+| `docs/media/fig4_quantum_geometry_and_kernels.png` | binary | 268,262 |
 | `docs/media/social-preview.svg` | 32 | 3,370 |
 | `docs/operations.md` | 13 | 1,106 |
 | `docs/reviews/2026-12-03-redteam.md` | 25 | 5,123 |
@@ -212,7 +215,7 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 | `paper/figures/fig1_bcnw_and_census.pdf` | binary | 46,551 |
 | `paper/figures/fig2_qosc4_cad_and_pde.pdf` | binary | 64,279 |
 | `paper/figures/fig3_frequency_sweep_and_prereg.pdf` | binary | 51,425 |
-| `paper/figures/fig4_quantum_geometry_and_kernels.pdf` | binary | 47,258 |
+| `paper/figures/fig4_quantum_geometry_and_kernels.pdf` | binary | 47,413 |
 | `paper/main.tex` | 369 | 42,361 |
 | `paper/refs.bib` | 133 | 4,925 |
 
@@ -232,6 +235,8 @@ Total indexed repository files (excluding `.git`, `.lake`, `rust/target`, `paper
 
 | File | Lines | Bytes |
 |---|---:|---:|
+| `results/hardening_cycle1_report.json` | 9 | 151 |
+| `results/hardening_cycle2_report.json` | 9 | 151 |
 | `results/lean_axioms.txt` | 53 | 4,522 |
 | `results/moonlab_conduit_report.json` | 478 | 12,219 |
 | `results/nanoda_config.json` | 13 | 381 |
