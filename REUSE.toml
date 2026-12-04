@@ -1,0 +1,16 @@
+version = 1
+
+[[annotations]]
+path = ["lean/**", "rust/**", "zig/**", "c/**", "cpp/**", "asm/**", "eshkol/**", "python/**", "reference/**", "scripts/**", "stack/**", "tests/**", "examples/**", ".github/**"]
+SPDX-FileCopyrightText = "2026 Alexander Stephen Donahue"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["paper/**", "blueprint/**", "docs/**", "dist/**", "cad/**", "data/**", "results/**", "*.md", "CITATION.cff", "formalization.yaml", "repo.yaml", "llms.txt", "llms-full.txt"]
+SPDX-FileCopyrightText = "2026 Alexander Stephen Donahue"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["third_party/**"]
+SPDX-FileCopyrightText = "Tsotchke contributors"
+SPDX-License-Identifier = "MIT"

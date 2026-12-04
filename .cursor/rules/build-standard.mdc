@@ -1,0 +1,7 @@
+---
+description: Canonical Build Standard v1.2.0 and research verification pointer
+globs: "**/*"
+alwaysApply: true
+---
+
+Follow `AGENTS.md` and `docs/build-standard.md` (Build Standard for LLMs v1.2.0). Never fabricate results; classify all findings under the 10-class taxonomy (`bug`, `error`, `issue`, `problem`, `concern`, `dilemma`, `conflict`, `gap`, `hole`, `blindspot`).
